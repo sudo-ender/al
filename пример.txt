@@ -1,0 +1,98 @@
+PROGRAM CS
+
+using System;
+using static System.Console;
+namespace CalculatorApp
+{
+    public class Calculator
+    {
+        public double Add(double a, double b)
+        {
+            return a + b;
+        }
+
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Calculator calc = new Calculator();
+
+            try
+            {
+                Write("Введите первое число: ");
+                double a = Convert.ToDouble(ReadLine());
+
+                Write("Введите второе число: ");
+                double b = Convert.ToDouble(ReadLine());
+
+                double f = calc.Add(a, b);
+                WriteLine($"\n{a} + {b} = {f}");
+            }
+            catch
+            {
+                WriteLine("Ошибка. Введите число.");
+            }
+            
+        }
+    }
+}
+
+
+
+
+
+
+XUINT
+
+
+using CalculatorApp;
+using Xunit;
+
+namespace CalculatorApp.Tests
+{
+    public class UnitTest1
+    {
+        [Fact] // фиксированный тест
+        public void test1()
+        {
+            // Подготовка
+            Calculator calc = new Calculator();
+
+            // Действие
+            double result = calc.Add(5.5, 3.2);
+
+            // Проверка
+            Assert.Equal(8.7, result);
+        }
+
+        [Fact]
+        public void test2()
+        {
+            Calculator calc = new Calculator();
+            double result = calc.Add(-5.5, -3.2);
+            Assert.Equal(-8.7, result);
+        }
+
+        [Fact]
+        public void test3()
+        {
+            Calculator calc = new Calculator();
+            double result = calc.Add(0, 7.8);
+            Assert.Equal(7.8, result);
+        }
+
+        [Theory] // параметризованный тест
+        [InlineData(1, 2, 3)]
+        [InlineData(10, 20, 30)]
+        [InlineData(-5, 3, -2)]
+        [InlineData(0, 100, 100)]
+        public void test4_7(double a, double b, double ozidanie)
+        {
+            Calculator calc = new Calculator();
+            double result = calc.Add(a, b);
+            Assert.Equal(ozidanie, result);
+        }
+    }
+}

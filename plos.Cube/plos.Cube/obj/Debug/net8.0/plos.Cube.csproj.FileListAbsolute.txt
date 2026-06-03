@@ -1,0 +1,14 @@
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\bin\Debug\net8.0\plos.Cube.exe
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\bin\Debug\net8.0\plos.Cube.deps.json
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\bin\Debug\net8.0\plos.Cube.runtimeconfig.json
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\bin\Debug\net8.0\plos.Cube.dll
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\bin\Debug\net8.0\plos.Cube.pdb
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.AssemblyInfoInputs.cache
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.AssemblyInfo.cs
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.csproj.CoreCompileInputs.cache
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.dll
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\refint\plos.Cube.dll
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.pdb
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\plos.Cube.genruntimeconfig.cache
+C:\Users\Александр\source\repos\plos.Cube\plos.Cube\obj\Debug\net8.0\ref\plos.Cube.dll

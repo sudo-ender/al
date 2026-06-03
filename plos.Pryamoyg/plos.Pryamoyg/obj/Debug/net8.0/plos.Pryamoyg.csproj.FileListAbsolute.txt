@@ -1,0 +1,14 @@
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\bin\Debug\net8.0\plos.Pryamoyg.exe
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\bin\Debug\net8.0\plos.Pryamoyg.deps.json
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\bin\Debug\net8.0\plos.Pryamoyg.runtimeconfig.json
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\bin\Debug\net8.0\plos.Pryamoyg.dll
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\bin\Debug\net8.0\plos.Pryamoyg.pdb
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.AssemblyInfoInputs.cache
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.AssemblyInfo.cs
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.csproj.CoreCompileInputs.cache
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.dll
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\refint\plos.Pryamoyg.dll
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.pdb
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\plos.Pryamoyg.genruntimeconfig.cache
+C:\Users\Александр\source\repos\plos.Pryamoyg\plos.Pryamoyg\obj\Debug\net8.0\ref\plos.Pryamoyg.dll
